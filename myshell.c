@@ -1,4 +1,4 @@
-/// wanted to do a shell because i saw it on craftcoders
+/// wanted to do a shell because i saw it on codecrafters
 
 /*
 Example usage:
@@ -87,6 +87,7 @@ int main()
         if (strlen(input) == 0)
             continue;
 
+        // tokenize input
         char *args[MAX_ARGS];
         int argc = 0;
         char *token = strtok(input, " ");
@@ -128,6 +129,7 @@ int main()
             continue;
         }
 
+        // construct command line
         char cmdline[MAX_INPUT] = "";
         for (int i = 0; i < argc; i++)
         {
@@ -161,6 +163,6 @@ int main()
         CloseHandle(pi.hThread);
     }
 
-    printf("Auf Wiedersehen!\n");
+    printf("Goodbye!\n");
     return 0;
 }
